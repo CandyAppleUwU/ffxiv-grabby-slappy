@@ -1,0 +1,27 @@
+[
+  {
+    "Author": "CandyApple",
+    "Name": "Slappy & Grabby",
+    "InternalName": "GrabbySlappy",
+    "AssemblyVersion": "0.1.0",
+    "Description": "Hold your key and circles appear over the butt, breasts, belly and thighs of characters near the camera.\n\n- Click a circle: slap (it jiggles).\n- Hold the click: grab and pull, then let go and it springs back.\n\nOnly you see it. Open settings with /slappy (or /grabby, /slappygrabby, /slappyandgrabby, /slappy&grabby).",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "physics",
+      "jiggle",
+      "fun"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Hold a key, then grab or slap characters - they jiggle back",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/CandyAppleUwU/ffxiv-grabby-slappy",
+    "LastUpdated": 1795706027,
+    "DownloadLinkInstall": "https://github.com/CandyAppleUwU/ffxiv-grabby-slappy/releases/download/v0.1.0/GrabbySlappy.zip",
+    "DownloadLinkTesting": "https://github.com/CandyAppleUwU/ffxiv-grabby-slappy/releases/download/v0.1.0/GrabbySlappy.zip",
+    "DownloadLinkUpdate": "https://github.com/CandyAppleUwU/ffxiv-grabby-slappy/releases/download/v0.1.0/GrabbySlappy.zip"
+  }
+]
